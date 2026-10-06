@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkyogidental_site=self.webpackChunkyogidental_site||[]).push([["7776"],{7823(e){e.exports=JSON.parse('{"metadata":{"permalink":"/blogs/page/2","page":2,"postsPerPage":10,"totalPages":2,"totalCount":16,"previousPage":"/blogs","blogDescription":"Dental health tips and news from Yogi Dental Center","blogTitle":"Blogs"}}')}}]);
